@@ -46,10 +46,10 @@ Retrieves the public profile, statistics, and recent game history for a specific
 
 **Function Signature:**
 ```go
-func (c *Client) GetPlayerInfo(usernameOrID string) (*PlayerInfoResponse, error)
+func (c *Client) GetPlayerInfo(username string) (*PlayerInfoResponse, error)
 ```
 
-*   **`usernameOrID`**: The exact username (e.g., "WolfyAdmin") OR the unique UUID string.
+*   **`username`**: The exact username (e.g., "WolfyAdmin").
 
 **Returns:** A `PlayerInfoResponse` struct containing:
 *   `User`: Basic info (Rank, XP, Bio).
