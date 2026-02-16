@@ -36,13 +36,6 @@ To set the `WOLFY_TOKEN` environment variable, use the following commands for yo
 
 **Note:** Replace `your_session_token_here` with the actual session token you copied from the browser.
 
-### Security Best Practices
-
-- **Environment Variables:** Store tokens in `WOLFY_TOKEN` environment variable
-- **Never Hardcode:** Avoid committing tokens to source control
-- **Token Protection:** Treat tokens with same security as passwords
-- **Scope Limitation:** Use least-privilege tokens when possible
-
 ### Client Initialization
 
 **Method:** `NewClient(token string)`
