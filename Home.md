@@ -49,8 +49,6 @@ func main() {
 }
 ```
 
-For instructions on obtaining and using the session token, please refer to the [README](https://github.com/go-lover/go-wolfy#authentication) section.
-
 ## Documentation
 
 ### API Reference
