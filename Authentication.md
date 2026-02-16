@@ -11,6 +11,38 @@ The go-wolfy library uses session token authentication to interact with the Wolf
 3. **Cookie Extraction:** Locate and copy the `wolfy` session cookie
 4. **Token Format:** String beginning with `s%3A` followed by UUID and signature
 
+### Setting the Environment Variable
+
+To set the `WOLFY_TOKEN` environment variable, use the following commands for your operating system:
+
+#### Windows
+1. Open Command Prompt as Administrator.
+2. Run the following command to set the environment variable:
+   ```cmd
+   setx WOLFY_TOKEN "your_session_token_here"
+   ```
+3. To make the variable available in the current session, run:
+   ```cmd
+   set WOLFY_TOKEN=your_session_token_here
+   ```
+
+#### macOS and Linux
+1. Open a terminal window.
+2. Run the following command to set the environment variable:
+   ```sh
+   export WOLFY_TOKEN="your_session_token_here"
+   ```
+3. To make the variable persistent, add the above line to your shell configuration file (e.g., `.bashrc`, `.zshrc`, or `.profile`).
+
+**Note:** Replace `your_session_token_here` with the actual session token you copied from the browser.
+
+### Security Best Practices
+
+- **Environment Variables:** Store tokens in `WOLFY_TOKEN` environment variable
+- **Never Hardcode:** Avoid committing tokens to source control
+- **Token Protection:** Treat tokens with same security as passwords
+- **Scope Limitation:** Use least-privilege tokens when possible
+
 ### Client Initialization
 
 **Method:** `NewClient(token string)`
